@@ -13,7 +13,7 @@ class printNTo1 {
             System.out.println(n);
             n--;
         }
-        
+        System.out.println("leeo emd");
         sc.close();
     }
 }
