@@ -14,6 +14,7 @@ public class squareNumbers {
         }
         
 System.out.println("leep end");
+
         sc.close();
     }
 }
