@@ -3,6 +3,7 @@
 import java.util.Scanner;
 
 public class sumOfNumbers {
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -15,8 +16,9 @@ public class sumOfNumbers {
         for (int i = 1; i <= n; i++) {
             sum = sum + i;
         }
-        
-System.out.println("loo[ end");
+
+        System.out.println("loop end");
+
         System.out.println("Sum = " + sum);
 
         sc.close();
