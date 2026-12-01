@@ -12,7 +12,9 @@ class print1ToN {
         for (int i = 1; i <= n; i++) {
             System.out.println(i);
         }
+        
       System.out.println("leep end ");
+
         sc.close();
     }
 }
