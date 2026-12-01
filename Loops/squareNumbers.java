@@ -13,7 +13,8 @@ public class squareNumbers {
             System.out.println("Square of " + i + " = " + square);
         }
         
-System.out.println("leep end");
+
+System.out.println("loop end");
 
         sc.close();
     }
