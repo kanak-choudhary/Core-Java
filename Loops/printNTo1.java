@@ -14,6 +14,7 @@ class printNTo1 {
             n--;
         }
         System.out.println("loop end");
+        
         sc.close();
     }
 }
