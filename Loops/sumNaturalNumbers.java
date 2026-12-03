@@ -15,7 +15,6 @@ public class sumNaturalNumbers {
             sum = sum + i;
             i++;
         }
-
         System.out.println("Sum = " + sum);
 
         sc.close();
