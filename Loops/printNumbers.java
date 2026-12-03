@@ -14,7 +14,7 @@ public class printNumbers {
         for (int i = start; i <= end; i++) {
             System.out.println(i);
         }
-
+        System.out.println("loop end");
         sc.close();
     }
 }
