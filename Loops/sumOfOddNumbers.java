@@ -17,7 +17,6 @@ public class sumOfOddNumbers {
                 sum = sum + i;
             }
         }
-        
         System.out.println("Sum of odd numbers = " + sum);
 
         sc.close();
