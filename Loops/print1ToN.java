@@ -13,7 +13,7 @@ class print1ToN {
             System.out.println(i);
         }
         
-      System.out.println("leep end ");
+      System.out.println("loop end ");
 
         sc.close();
     }
