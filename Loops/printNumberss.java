@@ -13,7 +13,8 @@ public class printNumberss {
         do {
             System.out.println(i);
             i++;
-        } while (i <= n);
+        } 
+        while (i <= n);
 
         sc.close();
     }
