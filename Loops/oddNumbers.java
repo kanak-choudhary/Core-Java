@@ -3,6 +3,7 @@
 import java.util.Scanner;
 
 class oddNumbers {
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
@@ -14,7 +15,8 @@ class oddNumbers {
                 System.out.println(i);
             }
         }
-   System.out.println("loop end");
+
+        System.out.println("loop end");
 
         sc.close();
     }
