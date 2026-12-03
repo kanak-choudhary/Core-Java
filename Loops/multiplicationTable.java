@@ -14,6 +14,7 @@ class multiplicationTable {
         }
 
         System.out.println("loop end");
+        
         sc.close();
     }
 }   
