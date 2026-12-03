@@ -14,6 +14,7 @@ public class countNumbers {
             count++;
         }
 
+        
         System.out.println("Total count = " + count);
 
         sc.close();
