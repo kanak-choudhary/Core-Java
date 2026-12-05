@@ -10,6 +10,7 @@ public class formating {
                 "My name is %d and my age %s is",
                 age,name
         );
+        
         System.out.println(result);
     }
 }
