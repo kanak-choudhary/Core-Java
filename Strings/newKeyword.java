@@ -7,6 +7,7 @@ public class newKeyword {
         String s2 = "java";
 
         String s3 = new String("java");// String objects explicitly
+        
         String s4 = new String("java");
 
         System.out.println(s1 == s2);
