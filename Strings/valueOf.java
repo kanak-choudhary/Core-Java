@@ -2,6 +2,7 @@
 public class valueOf {
 
     public static void main(String[] args) {
+        
         int age = 22;
         double price = 99.50;
         boolean isActive = true;
