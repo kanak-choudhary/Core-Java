@@ -13,7 +13,7 @@ public class countNumbers {
         for (int i = 1; i <= n; i++) {
             count++;
         }
-
+        System.out.println("loop end");
         
         System.out.println("Total count = " + count);
 
