@@ -11,6 +11,7 @@ public class info {
         // System.out.println(course);
         
         String s1 = "Java";
+        
         String s2 = new String("Java");
 
         String s3 = s2.intern();
