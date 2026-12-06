@@ -7,7 +7,7 @@ public class info {
        
        
        
-        System.out.println(course);
+      
         
         String s1 = "Java";
 
