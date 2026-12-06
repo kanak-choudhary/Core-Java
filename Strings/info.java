@@ -6,7 +6,6 @@ public class info {
         
        
        
-       
         
         String s1 = "Java";
 
