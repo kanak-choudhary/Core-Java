@@ -5,7 +5,6 @@ public class info {
 
         
        
-        String course = "Java Programming";
         System.out.println(name);
         System.out.println(city);
         System.out.println(course);
