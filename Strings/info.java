@@ -5,7 +5,7 @@ public class info {
 
         
        
-        System.out.println(name);
+       
         System.out.println(city);
         System.out.println(course);
         
