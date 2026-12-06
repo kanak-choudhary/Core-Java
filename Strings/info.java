@@ -6,7 +6,7 @@ public class info {
         
        
        
-        System.out.println(city);
+       
         System.out.println(course);
         
         String s1 = "Java";
