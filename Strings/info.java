@@ -4,7 +4,7 @@ public class info {
     public static void main(String[] args) {
 
         
-        String city = "Balaghat";
+       
         String course = "Java Programming";
         System.out.println(name);
         System.out.println(city);
