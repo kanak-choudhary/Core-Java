@@ -13,7 +13,7 @@ public class valueOf {
         String s2 = String.valueOf(price);
 
         String s3 = String.valueOf(isActive);
-        
+
         String s4 = String.valueOf(grade);
         
         System.out.println(s1);
@@ -21,7 +21,6 @@ public class valueOf {
         System.out.println(s2);
 
         System.out.println(s3);
-
         System.out.println(s4);
     }
 }
