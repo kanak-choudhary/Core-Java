@@ -11,9 +11,8 @@ public class valueOf {
         String s1 = String.valueOf(age);
         String s2 = String.valueOf(price);
         String s3 = String.valueOf(isActive);
-
         String s4 = String.valueOf(grade);
-        
+
         System.out.println(s1);
 
         System.out.println(s2);
