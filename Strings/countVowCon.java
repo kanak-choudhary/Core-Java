@@ -10,12 +10,13 @@ public class countVowCon {
 
 
             char ch = Character.toLowerCase(str.charAt(i));
-            
+
             if (ch >= 'a' && ch <= 'z') {
 
                 if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') {
                     vowels++;
-                } else {
+                }
+                 else {
                     consonants++;
                 }
             }
