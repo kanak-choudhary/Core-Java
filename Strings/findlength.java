@@ -8,7 +8,6 @@ public class findlength {
             count++;
         }
 
-        
         System.out.println("length : "+ count);
     }
 }
