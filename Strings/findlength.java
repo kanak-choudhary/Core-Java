@@ -1,6 +1,6 @@
 public class findlength {
     public static void main(String[] args) {
-        
+               
         String str="java";
         int count=0;
 
