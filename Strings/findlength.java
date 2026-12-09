@@ -3,11 +3,10 @@ public class findlength {
         
         String str="java";
         int count=0;
-
         for(int i=0; i< str.toCharArray().length; i++){ // {j,a,v,a}
             count++;
         }
-        
+
         System.out.println("length : "+ count);
     }
 }
