@@ -7,6 +7,7 @@ public class findlength {
         for(int i=0; i< str.toCharArray().length; i++){ // {j,a,v,a}
             count++;
         }
+        
         System.out.println("length : "+ count);
     }
 }
