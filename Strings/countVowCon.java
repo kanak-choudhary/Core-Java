@@ -25,6 +25,7 @@ public class countVowCon {
         System.out.println("Total Vowels: " + vowels);
 
         System.out.println("Total Consonants: " + consonants);
+        
         System.out.println("Total character "+ Totalcount );
 
     }
