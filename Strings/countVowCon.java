@@ -2,6 +2,7 @@ public class countVowCon {
     public static void main(String[] args) {
 
         String str = "Java Programming";       
+        
         int vowels = 0;
         int consonants = 0;
 
