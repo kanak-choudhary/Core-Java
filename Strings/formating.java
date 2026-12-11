@@ -17,6 +17,7 @@ public class formating {
         // System.out.println(result);
 
         System.out.println(str.contains("kanak"));
+        
         System.out.println(str.concat(" hii"));
     }
 }
