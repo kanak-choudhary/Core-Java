@@ -7,6 +7,7 @@ public class formating {
         String str=" java vs python ";
 
         String name = "Rahul ";
+        
         int age = 22;
 
         String result = String.format(
