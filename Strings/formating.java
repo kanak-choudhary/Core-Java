@@ -7,7 +7,7 @@ public class formating {
         String str=" java vs python ";
 
         String name = "Rahul ";
-        
+
         int age = 22;
 
         String result = String.format(
@@ -16,9 +16,7 @@ public class formating {
         );
 
         System.out.println(name.trim());
-
         System.out.println(result);
-
         System.out.println(str.contains("kanak"));
 
         System.out.println(str.concat(" hii"));
