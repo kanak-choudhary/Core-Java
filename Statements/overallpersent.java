@@ -9,6 +9,7 @@ public class overallpersent {
         Scanner sc=new Scanner(System.in);
 
         System.out.print("Enter marks of math subject : ");
+        
         int maths=sc.nextInt();
 
         System.out.print("Enter marks of chemestry subject : ");
