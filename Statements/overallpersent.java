@@ -12,7 +12,6 @@ public class overallpersent {
         int maths=sc.nextInt();
 
         System.out.print("Enter marks of chemestry subject : ");
-        
         int chemestry=sc.nextInt();
 
         System.out.print("Enter marks of bio subject : ");
