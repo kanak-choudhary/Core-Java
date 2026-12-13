@@ -16,6 +16,7 @@ public class overallpersent {
 
         System.out.print("Enter marks of bio subject : ");
         
+
         int bio=sc.nextInt();
 
         int percent=(maths+chemestry+bio /maxmarks) *100;
