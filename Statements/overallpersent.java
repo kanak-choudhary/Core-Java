@@ -20,6 +20,7 @@ public class overallpersent {
         int percent=(maths+chemestry+bio /maxmarks) *100;
 
         System.out.println("overall Percentage is : "+ percent);
+        
 
 
         sc.close();
