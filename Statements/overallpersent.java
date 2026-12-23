@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 
 public class overallpersent {
@@ -22,7 +21,7 @@ public class overallpersent {
 
         System.out.println("overall Percentage is : "+ percent);
 
-        
+    
         sc.close();
-    }
+    } 
 }
