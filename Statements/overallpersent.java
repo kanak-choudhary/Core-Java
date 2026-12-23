@@ -21,8 +21,6 @@ public class overallpersent {
         
         System.out.println("overall Percentage is : "+ percent);
 
-
-        
         sc.close();
     } 
 }
