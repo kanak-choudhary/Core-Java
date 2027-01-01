@@ -150,7 +150,5 @@ class Main{
         list.display();
         
 
-        
-
     }
 }
