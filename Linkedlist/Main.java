@@ -148,9 +148,6 @@ class Main{
 
         System.out.println("Reversed List:");
         list.display();
-
-
-
         
 
     }
